@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/YTAgenteAndroidOFC/Awesome-Themes/blob/main/file_000000005088820eb1f37b2e3592c897.png?raw=true" alt="Awesome Themes" width="100%"/>
+<img src="https://github.com/YTAgenteAndroidOFC/Awesome-Themes/blob/main/file_000000005088820eb1f37b2e3592c897.png?raw=true" alt="Awesome Themes" width="420"/>
 
 <br/>
 
@@ -33,7 +33,7 @@ Launchers, ícones, widgets, painéis e tudo que muda o visual do sistema.
 #### [NONE Launcher](https://github.com/YTAgenteAndroidOFC/None-Launcher)
 <sub>Launcher · Android 13+ · Sem root</sub>
 
-Launcher minimalista inspirado no visual do **Nothing OS**, com tipografia Dot Matrix, widgets de relógio próprios e tela inicial personalizável.
+Launcher minimalista inspirado no visual do **Nothing OS**, com tipografia Dot Matrix e widgets de relógio próprios.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-000000?style=flat-square&logo=kotlin&logoColor=white)
 ![Compose](https://img.shields.io/badge/Jetpack_Compose-000000?style=flat-square&logo=jetpackcompose&logoColor=white)
@@ -98,6 +98,3 @@ Conhece um app que combina com a lista? Abra uma *issue* ou *pull request* com:
 
 <div align="center">
 
-<sub>Feito com 💜 por <a href="https://github.com/YTAgenteAndroidOFC">YTAgenteAndroidOFC</a></sub>
-
-</div>
